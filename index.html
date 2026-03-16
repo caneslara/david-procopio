@@ -1,0 +1,488 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Escola Estadual Professor David Procópio</title>
+
+<style>
+
+/* RESET */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+/* BODY */
+
+body{
+font-family:Arial, Helvetica, sans-serif;
+background:#f5f7fa;
+color:#333;
+line-height:1.6;
+}
+
+/* HEADER */
+
+header{
+background:#0b2a4a;
+color:white;
+padding:20px;
+top:0;
+z-index:1000;
+}
+
+.logo-area{
+display:flex;
+align-items:center;
+gap:20px;
+}
+
+.logo-area img{
+width:80px;
+border-radius:0px 60px 0px 60px;
+}
+
+/* MENU */
+
+nav{
+margin-top:15px;
+}
+
+nav ul{
+list-style:none;
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#a8c6ff;
+}
+
+/* MENU MOBILE */
+
+.menu-toggle{
+display:none;
+font-size:26px;
+cursor:pointer;
+}
+
+/* BANNER */
+
+.banner{
+background:linear-gradient(135deg,#123b63,#1d5fa3);
+color:white;
+text-align:center;
+padding:120px 20px;
+}
+
+.banner h2{
+font-size:40px;
+margin-bottom:15px;
+}
+
+/* SECTIONS */
+
+section{
+padding:60px 20px;
+max-width:1100px;
+margin:auto;
+}
+
+h2{
+color:#123b63;
+margin-bottom:25px;
+}
+
+/* CARDS */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+/* TABELAS */
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+}
+
+th,td{
+border:1px solid #ddd;
+padding:12px;
+text-align:center;
+}
+
+th{
+background:#0b2a4a;
+color:white;
+}
+
+/* BOLETIM */
+
+.boletim{
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.boletim img{
+width:200px;
+margin-top:15px;
+}
+
+/* GALERIA */
+
+.galeria{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.galeria img{
+width:100%;
+border-radius:10px;
+transition:0.3s;
+}
+
+.galeria img:hover{
+transform:scale(1.05);
+}
+
+/* CONTATO */
+
+.contato p{
+margin-bottom:10px;
+}
+
+/* FOOTER */
+
+footer{
+background:#0b2a4a;
+color:white;
+text-align:center;
+padding:30px;
+margin-top:40px;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:768px){
+
+nav ul{
+display:none;
+flex-direction:column;
+margin-top:15px;
+}
+
+nav ul.active{
+display:flex;
+}
+
+.menu-toggle{
+display:block;
+}
+
+.logo-area{
+flex-direction:column;
+text-align:center;
+}
+
+.banner h2{
+font-size:28px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo-area">
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGAqV6YfYS5YFuO1S_1kagmsr31sYFT_5xbQ&s">
+
+<div>
+<h1>Escola Estadual Professor David Procópio</h1>
+<p>Ervália • Minas Gerais</p>
+</div>
+
+</div>
+
+<div class="menu-toggle" onclick="toggleMenu()">
+☰
+</div>
+
+<nav>
+
+<ul id="menu">
+
+<li><a href="#inicio">Início</a></li>
+<li><a href="#sobre">Sobre</a></li>
+<li><a href="#valores">Missão</a></li>
+<li><a href="#turmas">Turmas</a></li>
+<li><a href="#horarios">Horários</a></li>
+<li><a href="#calendario">Calendário</a></li>
+<li><a href="#boletim">Boletim</a></li>
+<li><a href="#noticias">Notícias</a></li>
+<li><a href="#regras">Regras</a></li>
+<li><a href="#galeria">Galeria</a></li>
+<li><a href="#contato">Contato</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<section class="banner" id="inicio">
+
+<h2>Educação que constrói o futuro</h2>
+<p>Formando cidadãos com conhecimento, ética e responsabilidade.</p>
+
+</section>
+
+<section id="sobre">
+
+<h2>Sobre a Escola</h2>
+
+<p>
+A Escola Estadual Professor David Procópio é uma instituição de ensino localizada em Ervália, Minas Gerais, dedicada à formação educacional, social e cultural dos estudantes.
+</p>
+
+</section>
+
+<section id="valores">
+
+<h2>Missão, Visão e Valores</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Missão</h3>
+<p>Promover educação de qualidade formando cidadãos críticos.</p>
+</div>
+
+<div class="card">
+<h3>Visão</h3>
+<p>Ser referência em educação pública na região.</p>
+</div>
+
+<div class="card">
+<h3>Valores</h3>
+<p>Respeito, ética, cidadania e compromisso com o conhecimento.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="turmas">
+
+<h2>Turmas</h2>
+
+<div class="cards">
+
+<div class="card">6º Ano — Tarde</div>
+<div class="card">7º Ano — Tarde</div>
+<div class="card">8º Ano — Tarde</div>
+<div class="card">9º Ano — Tarde</div>
+<div class="card">1º EM — Manhã / Noite</div>
+<div class="card">2º EM — Manhã / Noite</div>
+<div class="card">3º EM — Manhã / Noite</div>
+
+</div>
+
+</section>
+
+<section id="horarios">
+
+<h2>Horários</h2>
+
+<table>
+
+<tr><th>Horário</th><th>Atividade</th></tr>
+<tr><td>07:00</td><td>Início turno manhã</td></tr>
+<tr><td>12:20</td><td>Fim turno manhã</td></tr>
+<tr><td>12:35</td><td>Início turno tarde</td></tr>
+<tr><td>17:00</td><td>Fim turno tarde</td></tr>
+<tr><td>19:00</td><td>Início turno noite</td></tr>
+<tr><td>22:30</td><td>Fim turno noite</td></tr>
+
+</table>
+
+</section>
+
+<section id="calendario">
+
+<h2>Calendário Escolar</h2>
+
+<table>
+
+<tr><th>Data</th><th>Evento</th></tr>
+<tr><td>05/02</td><td>Início do ano letivo</td></tr>
+<tr><td>21/04</td><td>Feriado Tiradentes</td></tr>
+<tr><td>15/06</td><td>Festa Junina</td></tr>
+<tr><td>10/07</td><td>Férias</td></tr>
+<tr><td>05/08</td><td>Retorno das aulas</td></tr>
+
+</table>
+
+</section>
+
+<section id="boletim">
+
+<h2>Boletim Escolar</h2>
+
+<div class="boletim">
+
+<p>O boletim escolar pode ser acessado pelo portal Cidadão MG.</p>
+
+<img src="https://sigconsaida.mg.gov.br/wp-content/uploads/2023/03/qr_code_resolucao_ses.png">
+
+</div>
+
+</section>
+
+<section id="noticias">
+
+<h2>Notícias</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Projeto de Leitura</h3>
+<p>Incentivo ao hábito da leitura entre alunos.</p>
+</div>
+
+<div class="card">
+<h3>Olimpíada de Matemática</h3>
+<p>Participação na OBMEP.</p>
+</div>
+
+<div class="card">
+<h3>Feira de Ciências</h3>
+<p>Projetos científicos apresentados pelos alunos.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="regras">
+
+<h2>Regras</h2>
+
+<ul>
+
+<li>Respeitar professores e colegas.</li>
+<li>Manter o ambiente limpo.</li>
+<li>Não usar celular em aula.</li>
+<li>Chegar no horário.</li>
+<li>Usar uniforme.</li>
+
+</ul>
+
+</section>
+
+<section id="galeria">
+
+<h2>Galeria</h2>
+
+<div class="galeria">
+
+<img src="https://images.unsplash.com/photo-1596495577886-d920f1fb7238">
+<img src="https://images.unsplash.com/photo-1606326608606-aa0b62935f2b">
+<img src="https://live.staticflickr.com/2889/10975268164_286305a719_z.jpg">
+<img src="https://images.unsplash.com/photo-1509062522246-3755977927d7">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGPNu1iIj3lx0ySmEcg7Grwm3GhtbKnFpicg&amp;s"/>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0vpJg367muYYnsrShFdoJ6mCkggASKI-Ksw&amp;s"/>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOSxNKZjEVZo4kmTpCn0krf42lfQxfkdZV9Q&amp;s"/>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSg7dSrpcLncpYx9q07I6Yk0gpA3jGz0CIkJw&amp;s"/>
+
+</div>
+
+</section>
+
+<section id="contato" class="contato">
+
+<h2>Contato</h2>
+
+<p><strong>Endereço:</strong> Praça Doutor Edgard Vasconcelos, s/n</p>
+<p><strong>Telefone:</strong> (32) 3554-1169</p>
+<p><strong>Email:</strong> escola@email.com</p>
+
+</section>
+
+<footer>
+
+<p>© 2026 Escola Estadual Professor David Procópio</p>
+<p>Site institucional</p>
+<p>Site produzido por Lara Teixeira</p>
+
+</footer>
+
+<script>
+
+/* MENU MOBILE */
+
+function toggleMenu(){
+document.getElementById("menu").classList.toggle("active");
+}
+
+/* SCROLL SUAVE */
+
+document.querySelectorAll("nav a").forEach(link=>{
+
+link.addEventListener("click",function(e){
+
+e.preventDefault();
+
+const destino=this.getAttribute("href");
+
+document.querySelector(destino).scrollIntoView({
+behavior:"smooth"
+});
+
+});
+
+});
+
+</script>
+
+</body>
+</html>
